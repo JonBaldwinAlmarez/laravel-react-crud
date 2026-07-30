@@ -1,0 +1,58 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+auth.json
+
+# Dependencies
+/vendor
+/node_modules
+
+# Logs and caches
+*.log
+.phpunit.cache
+.phpunit.result.cache
+.pint.cache
+
+# Laravel generated files
+/bootstrap/ssr
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/logs/*
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+# IDEs and editors
+/.fleet
+/.idea
+/.vscode
+/.zed
+/.cursor
+/.nova
+
+# PHP tools
+.phpactor.json
+_ide_helper.php
+
+# Local tools
+composer.phar
+Homestead.json
+Homestead.yaml
+
+# Node package-manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
