@@ -13,4 +13,10 @@ class ProductController extends Controller
         // logic to retrieve and return a list of products
         return Inertia::render('products/Index', []);
     }
+    // logic to retrieve and return a list of products
+    public function create()
+    {
+        // logic to display the product creation form
+        return Inertia::render('products/Create', []);
+    }
 }

@@ -12,8 +12,10 @@ Route::middleware(['auth'])->group(function () {
     Route::get('dashboard', function () {
         return Inertia::render('dashboard');
     })->name('dashboard');
-    
-    Route::get('/products', [ProductController::class,'index'])->name('products.index');
+
+    Route::get('/products', [ProductController::class,'index'])->name('products.index'); // Products route
+
+    Route::get('/products/create', [ProductController::class,'create'])->name('products.create');
 
 });
 
